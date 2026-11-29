@@ -1,16 +1,21 @@
 # Apps by Lena – öffentliche Website
 
-Die öffentliche Website enthält ausschließlich Seiten, veröffentlichte App-Informationen, Kontakt und Datenschutzerklärungen. Kein App-Quellcode, keine Android-Builds, keine Secrets oder Nutzerdaten.
+Ein öffentliches Repository ausschließlich für öffentlich bestimmte Website-Inhalte, App-Informationen, Datenschutz und Support. Kein App-Quellcode, keine APK/AAB, keine Secrets oder Nutzerdaten.
 
 ## Veröffentlichung
-GitHub Pages: Branch `main`, Verzeichnis `/`. Keine externen Skripte, Tracking oder Build-Abhängigkeiten.
+GitHub Pages: `main`, `/`. Statisches HTML/CSS, keine externen Skripte, Schriften oder Tracking.
 
-## URLs
-- `/`: Apps by Lena
-- `/leseraupe/`: öffentliche App-Information
-- `/leseraupe/privacy.html`: bestehende Datenschutz-URL (dauerhaft beibehalten!)
-- `/datenschutz.html`: Datenschutz der Website und Übersicht der App-Erklärungen
+## Dauerhafte URLs
+- `/`: Hauptseite
+- `/apps/leseraupe/`: App-Information
+- `/privacy/leseraupe.html`: Datenschutz Lese-Raupe (kanonisch)
+- `/leseraupe/privacy.html`: bestehende, in veröffentlichten App-Versionen hinterlegte Datenschutz-URL — dauerhaft als inhaltlich identische Seite erhalten
+- `/leseraupe/`: ältere App-URL — App-Information
+- `/leseraupe/sw.js`: deaktiviert den früheren Service Worker ohne Löschung lokal gespeicherter App-Daten
+- `/datenschutz.html`: Website-Datenschutz und App-Übersicht
 - `/kontakt.html`: Kontakt und Support
 
+Die beiden Datenschutz-Dateien für Lese-Raupe müssen bei Änderungen inhaltlich synchron bleiben.
+
 ## Neue Apps
-Für jede veröffentlichte App ein eigenes Verzeichnis `<app-slug>/` mit `index.html` und `privacy.html` anlegen. Erst die fertige, app-spezifische Erklärung veröffentlichen, dann URL in Play Console und der App hinterlegen. Alte Links niemals löschen oder umbenennen. Neue App-Quellcode-Repositories privat erstellen. Website und App-Datenschutz auf tatsächliche Datenverarbeitung prüfen. Änderungen in Play Console und App bei Bedarf abgleichen.
+Quellcode-Repositories privat halten. Vor der Veröffentlichung für jede App `apps/<slug>/index.html` und `privacy/<slug>.html` anlegen, Datenschutzerklärung auf tatsächliche Datenverarbeitung prüfen, öffentliche HTTPS-Adresse testen und in Google Play Console und in der App hinterlegen. Die zentralen App- und Datenschutzübersichten ergänzen. Alte URLs nicht löschen oder umbenennen.
