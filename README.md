@@ -12,6 +12,8 @@ GitHub Pages: `main`, `/`. Statisches HTML/CSS, keine externen Skripte, Schrifte
 - `/leseraupe/privacy.html`: bestehende, in veröffentlichten App-Versionen hinterlegte Datenschutz-URL — dauerhaft als inhaltlich identische Seite erhalten
 - `/leseraupe/`: ältere App-URL — App-Information
 - `/leseraupe/sw.js`: deaktiviert den früheren Service Worker ohne Löschung lokal gespeicherter App-Daten
+- `/apps/spurenraupe/`: App-Information Spuren-Raupe: Lesekrimi (`app.spurenraupe`)
+- `/privacy/spurenraupe.html`: Datenschutz Spuren-Raupe (in der App und in der Play Console hinterlegt)
 - `/datenschutz.html`: Website-Datenschutz und App-Übersicht
 - `/kontakt.html`: Kontakt und Support
 
