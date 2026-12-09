@@ -14,6 +14,7 @@ GitHub Pages: `main`, `/`. Statisches HTML/CSS, keine externen Skripte, Schrifte
 - `/leseraupe/sw.js`: deaktiviert den früheren Service Worker ohne Löschung lokal gespeicherter App-Daten
 - `/apps/spurenraupe/`: App-Information Spuren-Raupe: Lesekrimi (`app.spurenraupe`)
 - `/privacy/spurenraupe.html`: Datenschutz Spuren-Raupe (in der App und in der Play Console hinterlegt)
+- `/privacy/rechenraupe.html`: Datenschutz Rechen-Raupe (`app.rechenraupe`, noch nicht veröffentlicht; in der App im Bereich für Erwachsene hinterlegt)
 - `/datenschutz.html`: Website-Datenschutz und App-Übersicht
 - `/kontakt.html`: Kontakt und Support
 
