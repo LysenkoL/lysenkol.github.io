@@ -15,6 +15,7 @@ GitHub Pages: `main`, `/`. Statisches HTML/CSS, keine externen Skripte, Schrifte
 - `/apps/spurenraupe/`: App-Information Spuren-Raupe: Lesekrimi (`app.spurenraupe`)
 - `/privacy/spurenraupe.html`: Datenschutz Spuren-Raupe (in der App und in der Play Console hinterlegt)
 - `/privacy/rechenraupe.html`: Datenschutz Rechen-Raupe (`app.rechenraupe`, noch nicht veröffentlicht; in der App im Bereich für Erwachsene hinterlegt)
+- `/privacy/denk-raupe.html`: Datenschutz Denk-Raupe (`de.denkraupe.app`, noch nicht veröffentlicht; in der App im Bereich „Für Eltern“ hinterlegt; Quelle: `docs/DATENSCHUTZ.md` im App-Repository)
 - `/datenschutz.html`: Website-Datenschutz und App-Übersicht
 - `/kontakt.html`: Kontakt und Support
 
