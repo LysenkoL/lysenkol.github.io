@@ -1,0 +1,7 @@
+# Öffentliche Informationswebsite: Suchmaschinen dürfen alle Seiten abrufen.
+# Googlebot, Bingbot und OAI-SearchBot sind vom allgemeinen Zugriff umfasst.
+# Für GPTBot (Training, nicht Suche) gilt der bisherige allgemeine Zugriff unverändert.
+User-agent: *
+Disallow:
+
+Sitemap: https://lysenkol.github.io/sitemap.xml
